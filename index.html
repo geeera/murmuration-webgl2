@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Murmuration</title>
+  <meta name="description" content="A flock of 160,000 birds simulated on the GPU with raw WebGL 2. Type a word and the flock will write it across an evening sky." />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <canvas id="sky" aria-label="A flock of birds over evening hills"></canvas>
+  <header>
+    <h1>Murmuration</h1>
+    <p><span id="count">160,000</span> birds on the GPU, no libraries. Move through the flock to scatter it.</p>
+  </header>
+  <p class="fallback">This demo needs WebGL 2, and your browser has it turned off.</p>
+  <div class="controls">
+    <input id="word" type="text" maxlength="10" placeholder="Type a word" aria-label="Word for the flock to write" autocomplete="off" spellcheck="false" />
+    <div role="group" aria-label="Shape">
+      <button type="button" data-shape="flock" aria-pressed="true">Flock</button>
+      <button type="button" data-shape="bird" aria-pressed="false">Bird</button>
+      <button type="button" data-shape="globe" aria-pressed="false">Globe</button>
+      <button type="button" data-shape="knot" aria-pressed="false">Knot</button>
+    </div>
+  </div>
+  <p class="tag">Pet project</p>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
